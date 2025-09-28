@@ -56,10 +56,10 @@ The UX will feature **Matrix-inspired responses**, making the fact-checking proc
 ## 🔹 Tech Stack (Planned)
 
 * **Bot Platform:** Telegram Bot API, WhatsApp Business API.
-* **NLP Model:** Pre-trained fake news detection model (e.g., transformers).
+* **LLM:** Pre-trained fake news detection model (e.g., Grok).
 * **APIs:** Fact-checking APIs (e.g., Google Fact Check Tools, News APIs).
 * **Backend:** Python/Node.js for orchestration.
-* **Deployment:** Cloud-hosted (Heroku/Render/AWS).
+* **Deployment:** Cloud-hosted.
 
 ---
 
