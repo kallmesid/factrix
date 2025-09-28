@@ -35,22 +35,9 @@ The UX will feature **Matrix-inspired responses**, making the fact-checking proc
 
 ## 🔹 Key Features
 
-* ⚡ **Instant Verification** – Quick fact-check without leaving the chat app.
-* 🔗 **Cross-verification** – Uses pre-trained NLP models + external fact-checking APIs.
-* 🎨 **Color-Coded Feedback** – Simple, visual credibility markers.
-* 🎭 **Matrix-Inspired UX** – Gamified, immersive experience to engage users.
-* 📱 **No Extra App** – Works directly inside WhatsApp/Telegram.
-
----
-
-## 🔹 Expected Impact
-
-* Reduces the spread of misinformation **at its source**: messaging platforms.
-* Empowers users with tools to make informed decisions.
-* Lightweight and accessible solution for both tech-savvy and casual users.
-* Adds a fun, **Matrix-themed twist** to the otherwise serious problem of misinformation.
-
----
+*  **Instant Verification** – Quick fact-check without leaving the chat app.
+*  **Color-Coded Feedback** – Simple, visual credibility markers.
+*  **Matrix-Inspired UX** – Gamified, immersive experience to engage users.
 
 ## 🔹 Tech Stack (Planned)
 
@@ -62,13 +49,6 @@ The UX will feature **Matrix-inspired responses**, making the fact-checking proc
 
 ---
 
-## 🔹 Future Scope
-
-* Multilingual support to cover regional misinformation.
-* Browser extension for cross-platform verification.
-* Community-driven verification system.
-
----
 
 ## 🔹 The Matrix Connection
 
@@ -80,6 +60,9 @@ The UX will feature **Matrix-inspired responses**, making the fact-checking proc
 ## 👥 Team
 
 Hackathon team members: 
-TBD
+Aarav Patil
+Aditya Surse
+Hitesh Patil
+Siddhesh Hole
 
 ---
