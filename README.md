@@ -1,4 +1,3 @@
-# factrix
 # The Factrix
 
 *A Matrix-inspired bot to combat misinformation at its source*
